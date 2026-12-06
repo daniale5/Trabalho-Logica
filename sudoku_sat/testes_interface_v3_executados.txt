@@ -1,0 +1,8 @@
+Registro da primeira execução V3 (resumo observado no terminal):
+Comando: SUDOKU_BACKEND=sympy python -m unittest -v
+Ran 27 tests in 21.825s
+OK (skipped=5)
+22 aprovados; 5 AppTest ignorados por ausência de Streamlit/PySAT.
+A reexecução posterior foi interrompida pelo limite do ambiente; saída parcial em testes_interface_v3_reexecucao_parcial.txt.
+Compilação de app.py: OK.
+Teste CSS com DOM representativo no Chromium: entrada e saída 440.0 x 440.1 px em viewport 1200 px; 354 x 354 px em viewport 390 px. Não é execução do Streamlit.
